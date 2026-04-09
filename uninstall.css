@@ -1,0 +1,248 @@
+/* ═══════════════════════════════════════════════
+   LinkedShot — Uninstall Page (uninstall.css)
+═══════════════════════════════════════════════ */
+
+/* ── Goodbye Hero ─────────────────────────────── */
+
+.bye-hero {
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+  padding: 72px 32px 56px;
+  text-align: center;
+}
+
+.bye-hero__inner {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.bye-hero__emoji {
+  font-size: 56px;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.bye-hero__title {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4.5vw, 52px);
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: -0.03em;
+  margin-bottom: 16px;
+}
+
+.bye-hero__sub {
+  font-size: 16px;
+  color: var(--ink-mid);
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+/* ── Feedback Card ───────────────────────────── */
+
+.feedback-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 40px 40px;
+  box-shadow: var(--shadow-md);
+}
+
+.feedback-card__title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: -0.025em;
+  margin-bottom: 4px;
+}
+
+.feedback-card__sub {
+  font-size: 13.5px;
+  color: var(--ink-faint);
+  margin-bottom: 24px;
+}
+
+/* ── Reason Checkboxes ───────────────────────── */
+
+.reason-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.reason {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  user-select: none;
+}
+
+.reason:hover {
+  border-color: var(--blue);
+  background: var(--blue-xlight);
+}
+
+.reason input[type="checkbox"] {
+  display: none;
+}
+
+.reason__box {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #d1d5db;
+  border-radius: 4px;
+  flex-shrink: 0;
+  transition: border-color 0.15s, background 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reason input:checked ~ .reason__box {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.reason input:checked ~ .reason__box::after {
+  content: '';
+  width: 5px;
+  height: 9px;
+  border: 2px solid white;
+  border-top: none;
+  border-left: none;
+  transform: rotate(45deg) translate(-1px, -1px);
+  display: block;
+}
+
+.reason:has(input:checked) {
+  border-color: var(--blue);
+  background: var(--blue-xlight);
+}
+
+.reason__text {
+  font-size: 14px;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+/* ── Other Textarea ──────────────────────────── */
+
+.feedback-other {
+  margin-bottom: 24px;
+}
+
+.feedback-other__label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-mid);
+  margin-bottom: 8px;
+}
+
+.feedback-other__input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ink);
+  resize: vertical;
+  transition: border-color 0.15s;
+  outline: none;
+}
+
+.feedback-other__input:focus {
+  border-color: var(--blue);
+}
+
+.feedback-other__input::placeholder {
+  color: var(--ink-faint);
+}
+
+.feedback-skip {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+
+.feedback-skip a {
+  color: var(--ink-faint);
+  text-decoration: underline;
+}
+
+.feedback-skip a:hover { color: var(--ink-mid); }
+
+/* ── Success State ───────────────────────────── */
+
+.feedback-success {
+  text-align: center;
+  padding: 48px 20px;
+}
+
+.feedback-success__icon {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.feedback-success__title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: -0.025em;
+  margin-bottom: 12px;
+}
+
+.feedback-success__body {
+  font-size: 15px;
+  color: var(--ink-mid);
+  line-height: 1.7;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+/* ── Before You Go Features ──────────────────── */
+
+.bye-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  text-align: left;
+}
+
+.bye-feat {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 18px;
+}
+
+.bye-feat span {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.bye-feat p {
+  font-size: 14px;
+  color: var(--ink-mid);
+  line-height: 1.55;
+}
+
+.bye-feat strong { color: var(--navy); }
+
+@media (max-width: 600px) {
+  .feedback-card { padding: 28px 24px; }
+  .bye-features  { grid-template-columns: 1fr; }
+}
